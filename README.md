@@ -126,8 +126,7 @@ Smart-Traffic-Management/
 │── README.md
 ▶️ Installation & Setup
 1️⃣ Clone Repo
-git clone[ https://github.com/ganeshingale96/Smart-traffic-managment-TY-project-
-cd Smart-traffic-managment-TY-project-](https://github.com/rajratn07/Smart-Traffic-Management-System.git)
+git clone(https://github.com/rajratn07/Smart-Traffic-Management-System.git)
 
 2️⃣ Install Dependencies
 pip install pygame opencv-python torch torchvision numpy
@@ -184,7 +183,7 @@ Practical Smart City application
 
 👨‍💻 Author
 
-Ganesh Ingale
+RAJRATN GHATAGE
 
 Data Analyst | Python Developer
 
